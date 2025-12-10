@@ -1,0 +1,1 @@
+# AGI-Charter-Anti-Mimicry-Security-Memo
